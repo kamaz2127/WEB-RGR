@@ -1,0 +1,234 @@
+/* загальні стилі та шрифти */
+body {
+  font-family: 'Comfortaa', sans-serif;
+}
+
+h1, 
+h2, 
+.navbar-brand {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+}
+
+a {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+}
+
+/* головний екран */
+.hero-section {
+  background-image: linear-gradient(rgba(255, 255, 255, 0), rgba(255, 255, 255, 0)), url('../image/p2.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 70vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-section h1 {
+  font-weight: 700;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* картки */
+.card-img-top {
+  height: 500px;
+  object-fit: cover;
+}
+
+/* примусова сітка з 3-х колонок */
+.three-fixed > .card-col {
+  flex: 0 0 33.3333%;
+  max-width: 33.3333%;
+}
+
+/* навігація та футер */
+.navbar-logo {
+  height: 30px;
+  width: auto;
+  margin-right: 8px;
+  vertical-align: text-bottom;
+}
+
+.my-footer {
+  background-color: #171717;
+  color: #FFFFFF;
+}
+.my-footer a {
+  color: #FFFFFF;
+}
+
+/* кнопки */
+.btn-outline-primary {
+  color: #c71585;
+  border-color: #c71585;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus,
+.btn-outline-primary:active {
+  color: #ffffff;
+  background-color: #c71585;
+  border-color: #c71585;
+  box-shadow: none;
+}
+
+/* рейтинг */
+#rating .bg-primary {
+  background-color: #c71585 !important;
+}
+
+
+/* Анімація для карток альбомів [cite: 506] */
+.album-card {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+}
+
+.album-card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* Стилізація JS стрічки новин */
+.news-ticker-container {
+    border-top: 2px solid #89bafa;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 800px;
+    margin: 20px auto;
+}
+
+#news-ticker {
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+/* Стилізація віджета біографії */
+/* Основний контейнер віджета */
+.bio-glass-card {
+  background: rgba(255, 255, 255, 0.12); /* Напівпрозорий фон віджета */
+  backdrop-filter: blur(12px); /* Ефект розмиття скла */
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1); /* Плавний перехід для збільшення */
+  cursor: pointer;
+}
+
+/* Ефект збільшення при наведенні (Hover) */
+.bio-glass-card:hover {
+  transform: scale(1.03); /* Збільшення всього віджета на 3% */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); /* Посилення тіні */
+}
+
+/* Текст: робимо його повністю непрозорим та під колір картинки */
+.bio-title-custom {
+  font-family: 'Comfortaa', cursive;
+  font-size: 3.2rem;
+  color: #89bafa; /* Світло-сталевий блакитний */
+  font-weight: 700;
+  opacity: 1; /* Повна непрозорість тексту */
+}
+
+.bio-body-text {
+  font-family: 'Comfortaa', sans-serif;
+  color: #B0C4DE; /* Лавандовий відтінок */
+  font-size: 1.15rem;
+  line-height: 1.8;
+  opacity: 1; /* Повна непрозорість тексту */
+}
+
+/* Налаштування картинки праворуч */
+.bio-img-right {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Заповнює всю висоту */
+  min-height: 500px; /* Мінімальна висота для гарного вигляду */
+}
+
+/* Адаптивність для мобільних пристроїв */
+@media (max-width: 991px) {
+  .bio-img-right {
+    min-height: 300px; /* Менша висота для смартфонів */
+  }
+  .bio-title-custom {
+    font-size: 2.5rem;
+  }
+}
+
+/* Стилізація віджета з відео */
+.video-widget-glass {
+  background: rgba(255, 255, 255, 0.05); /* Легка прозорість */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 30px;
+  border: 1px solid rgba(176, 196, 222, 0.2);
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* Заголовок відео-блоку */
+.video-header {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3rem;
+  color: #B0C4DE; /* Світло-сталевий блакитний під колір картинки */
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Підзаголовок */
+.video-subtext {
+  font-family: 'Comfortaa', sans-serif;
+  color: #89bafa; /* Лавандовий непрозорий текст */
+  font-size: 1.2rem;
+}
+
+/* Контейнер для рамки відео */
+.video-frame-container {
+  max-width: 900px;
+  border: 8px solid rgba(255, 255, 255, 0.1); /* "Американська" товста рамка */
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.video-widget-glass:hover {
+  transform: scale(1.03); /* Збільшення всього віджета на 3% */
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); /* Посилення тіні */
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1); /* Плавний перехід для збільшення */
+}
+
+/* Коментар: Стилізація карток альбомів у стилі скла [cite: 326] */
+.album-card-glass {
+    background: rgba(255, 255, 255, 0.1); /* Прозорий фон [cite: 360] */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1); /* Плавна анімація [cite: 479] */
+}
+
+.album-card-glass:hover {
+    transform: translateY(-15px) scale(1.02); /* Збільшення при наведенні  */
+    box-shadow: 0 15px 35px rgba(199, 21, 133, 0.3); /* Рожеве свічення */
+}
+
+.album-card-glass img {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    height: 300px;
+    object-fit: cover; /* Заповнення картинкою [cite: 469] */
+}
+
+.album-card-glass .card-title {
+    color: #000000; /* Лавандовий колір тексту */
+    font-family: 'Comfortaa', sans-serif;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+
