@@ -270,7 +270,8 @@
       document.getElementById('eventDate').textContent = dateStr;
       document.getElementById('eventTime').textContent = event.time;
       document.getElementById('eventCity').textContent = event.city;
-      document.getElementById('googleMap').src = `http://googleusercontent.com/maps.google.com/6{event.q}&t=&z=13&ie=UTF8&iwloc=&output=embed`;
+      document.getElementById('googleMap').src = document.getElementById('googleMap').src =`https://maps.google.com/maps?q=${event.q}&t=&z=13&ie=UTF8&iwloc=&output=embed`;
+
       modal.show();
     }
 
